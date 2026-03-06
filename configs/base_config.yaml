@@ -1,0 +1,28 @@
+model:
+  architecture: vit_base_patch16_224
+  checkpoint_path: null  # Set to local path or leave null to use HuggingFace fallback
+  num_classes: 2
+  embed_dim: 768
+  num_layers: 12
+  num_heads: 12
+  head_dim: 64
+
+data:
+  ffpp_root: /data/ffpp/
+  celebdf_root: /data/celebdf/
+  dfdc_root: /data/dfdc/
+  micro_subset_size: 1000  # 500 real + 500 fake
+  batch_size: 32
+  num_workers: 4
+  compression: c23  # c23 or c40
+
+experiment:
+  seed: 42
+  output_dir: /outputs/
+  wandb_project: circuit-guided-pruning
+  wandb_run_name: null  # auto-generated if null
+  log_level: INFO
+
+hardware:
+  device: cuda
+  mixed_precision: false  # bf16 can be enabled for A100

@@ -1,0 +1,17 @@
+top3_selection_criterion: importance_score
+random_control_seed: 42
+hook_verification: true
+
+configs:
+  - name: full_surgical
+    description: Zero all attention heads classified as ARTIFACT
+    is_control: false
+  - name: top3_only
+    description: Zero only the top 3 artifact heads by importance score
+    is_control: false
+  - name: layer_level
+    description: Zero all heads in every layer that contains at least one artifact head
+    is_control: false
+  - name: random_control
+    description: Zero a random set of N heads (N = number of artifact heads), seed=42
+    is_control: true

@@ -1,0 +1,10 @@
+num_pairs: 500
+top_k_heads: 20
+importance_threshold: 0.1
+batch_heads_per_pass: 12  # process all heads in a layer in one batched forward pass
+save_intermediate: true
+intermediate_save_every: 50  # save partial results every N pairs
+
+logit_lens:
+  num_samples: 50
+  smooth_curve: true

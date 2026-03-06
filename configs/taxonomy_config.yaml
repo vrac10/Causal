@@ -1,0 +1,11 @@
+artifact_threshold_ratio: 2.0  # artifact_score must be 2x forensic_score for ARTIFACT label
+stimulus_samples_per_set: 100
+
+# Controlled stimulus parameters
+jpeg_quality_levels: [10, 20, 40, 60, 80, 95]
+blending_sigmas: [1, 5, 15]
+resolution_levels: [56, 112, 224]
+
+# Attention visualization
+visualize_top_k: 20
+face_bbox_padding: 10  # pixels of padding around face bbox

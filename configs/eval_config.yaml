@@ -1,0 +1,21 @@
+datasets:
+  - ffpp
+  - celebdf
+  - dfdc
+
+metrics:
+  - auc_roc
+  - eer
+  - average_precision
+
+bootstrap:
+  n_samples: 1000
+  confidence_level: 0.95
+  random_seed: 42
+
+results:
+  save_predictions: true
+  save_json: true
+  save_csv: true
+  log_wandb: true
+  generate_figures: true
